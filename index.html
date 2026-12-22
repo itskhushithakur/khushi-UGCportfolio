@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khushi Thakur UGC Portfolio</title>
+<meta name="claude:search" content="A UGC creator portfolio with a dark pink gradient hero, an about section and a grid of short vertical videos sorted into tech, food, makeup and beauty, lifestyle and photo carousels. Visitors watch the videos inline with sound toggles, then see services, rates and how to hire her for brand content.">
+<meta name="description" content="Khushi Thakur — Mumbai-based UGC creator for tech, food, lifestyle, makeup and beauty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=JetBrains+Mono:wght@400;500&family=La+Belle+Aurore&display=swap" rel="stylesheet">
+<style>
+/* ============ BRAND TOKENS ============ */
+:root{
+  --cream:#FAEADD; --ivory:#FFF6EC; --paper:#F4EEE4; --paper-2:#EFE7DA;
+  --espresso:#4A2414; --choc:#3B1813; --night:#1A0B14; --charcoal:#222023;
+  --blue:#9EC5EA; --orchid:#E59BE3; --magenta:#D46BC0; --lilac:#DDAAFF;
+  --rose:#F29CB7; --pink:#EE9BEB; --peach:#F4B6A0; --butter:#F6E08C; --plum:#522A6F; --wine:#6B2A5E;
+  --ink:#2B1710; --muted:#7A5A4C;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"DM Sans", system-ui, sans-serif;
+  --hand:"La Belle Aurore", cursive;
+  --mono:"JetBrains Mono", ui-monospace, monospace;
+  --shadow:0 1px 1px rgba(59,24,19,.08), 0 10px 24px -8px rgba(59,24,19,.28), 0 30px 60px -30px rgba(59,24,19,.35);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);overflow-x:clip;-webkit-font-smoothing:antialiased;line-height:1.55}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+section{position:relative}
+
+/* ============ TYPE ============ */
+.wordmark{font-family:var(--serif);line-height:.9;letter-spacing:-.045em;white-space:nowrap}
+.wordmark .it{font-style:italic;font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 1}
+.wordmark .up{font-weight:800;font-variation-settings:"SOFT" 60,"WONK" 0;letter-spacing:-.055em}
+.h2{font-family:var(--serif);font-weight:800;font-size:clamp(40px,6.4vw,84px);line-height:.95;letter-spacing:-.04em;font-variation-settings:"SOFT" 60}
+.h2 em{font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.03em}
+.eyebrow{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em}
+.hand{font-family:var(--hand)}
+.lede{font-size:clamp(16px,1.6vw,18px);max-width:52ch}
+.sec-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:56px}
+.sec-head .sparkle{width:42px;height:42px}
+
+/* ============ SURFACES ============ */
+.grain{isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.3;mix-blend-mode:overlay;pointer-events:none;z-index:0}
+.grain > *{position:relative;z-index:1}
+/* richer, darker-edged aura (no flat purple) */
+.aura{background:
+  radial-gradient(50% 60% at 8% 10%, var(--blue) 0%, transparent 62%),
+  radial-gradient(45% 55% at 96% 6%, var(--choc) 0%, transparent 70%),
+  radial-gradient(55% 55% at 12% 96%, #8E3A86 0%, transparent 66%),
+  radial-gradient(45% 50% at 92% 92%, var(--peach) 0%, transparent 62%),
+  radial-gradient(60% 55% at 50% 50%, #EBA8E6 0%, transparent 75%),
+  linear-gradient(160deg,#C984CB 0%,#9C4F95 55%,#6B2A5E 100%);}
+.aura--cool{background:
+  radial-gradient(50% 55% at 12% 20%, #43CDEE 0%, transparent 62%),
+  radial-gradient(55% 60% at 88% 25%, #3B5BF0 0%, transparent 65%),
+  radial-gradient(50% 50% at 75% 92%, #F2702E 0%, transparent 60%),
+  radial-gradient(60% 60% at 25% 85%, var(--lilac) 0%, transparent 65%),
+  linear-gradient(160deg,#8F86F0,#5B4BC9);}
+.aura--dark{background:
+  radial-gradient(45% 55% at 12% 15%, var(--magenta) 0%, transparent 65%),
+  radial-gradient(40% 50% at 92% 85%, var(--blue) 0%, transparent 65%),
+  radial-gradient(40% 45% at 80% 10%, #8B3A7A 0%, transparent 65%),
+  var(--night);}
+.paper{background:var(--paper);position:relative;isolation:isolate}
+.paper::before{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.14;mix-blend-mode:multiply;pointer-events:none;border-radius:inherit;z-index:0}
+.paper > *{position:relative;z-index:1}
+
+/* scalloped edges */
+.scallop-top::before,.scallop-bottom::after{content:"";position:absolute;left:0;right:0;height:18px;background-repeat:repeat-x;background-size:36px 18px;z-index:2;pointer-events:none}
+.scallop-top::before{top:-17px;background-image:radial-gradient(circle at 18px 18px,var(--sc) 17.5px,transparent 18.5px)}
+.scallop-bottom::after{bottom:-17px;background-image:radial-gradient(circle at 18px 0,var(--sc) 17.5px,transparent 18.5px)}
+
+/* ============ STICKERS ============ */
+.sparkle{color:var(--pink)}
+.star{position:absolute;width:44px;height:44px;filter:drop-shadow(0 3px 3px rgba(59,24,19,.35));z-index:5;pointer-events:none}
+.clip{position:absolute;width:30px;height:76px;filter:drop-shadow(1px 3px 2px rgba(0,0,0,.3));z-index:6;pointer-events:none}
+.bulldog{position:absolute;width:86px;height:60px;filter:drop-shadow(0 4px 3px rgba(0,0,0,.3));z-index:6;pointer-events:none}
+.seal{width:118px;height:118px;filter:drop-shadow(0 6px 10px rgba(59,24,19,.25))}
+.seal .ring{animation:spin 22s linear infinite;transform-origin:60px 60px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph{position:relative;overflow:hidden;background:
+  radial-gradient(70% 60% at 20% 15%, var(--a,#F29CB7) 0%, transparent 62%),
+  radial-gradient(70% 60% at 85% 90%, var(--b,#3B1813) 0%, transparent 65%),
+  var(--c,#E59BE3)}
+.ph::after{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.35;mix-blend-mode:overlay;pointer-events:none}
+.ph > img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph-label{position:absolute;inset:auto 0 50% 0;transform:translateY(50%);text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:rgba(255,255,255,.85);text-transform:uppercase;z-index:1}
+
+/* ============ NAV ============ */
+.nav{position:fixed;top:calc(14px + env(safe-area-inset-top, 0px));left:50%;transform:translateX(-50%);z-index:50;width:min(1100px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 22px;border-radius:999px;background:rgba(255,246,236,.78);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 8px 30px -12px rgba(26,11,20,.45);border:1px solid rgba(255,255,255,.5)}
+.nav .wordmark{font-size:26px;color:var(--espresso)}
+.nav ul{display:flex;gap:4px;list-style:none}
+.nav ul a{display:block;padding:8px 14px;border-radius:999px;font-weight:500;font-size:14.5px;transition:background .2s}
+.nav ul a:hover{background:rgba(229,155,227,.35)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s, box-shadow .2s, background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn--cream{background:var(--ivory);color:var(--espresso);box-shadow:0 10px 26px -10px rgba(26,11,20,.6)}
+.btn--dark{background:var(--espresso);color:var(--ivory)}
+.btn--pink{background:var(--pink);color:var(--espresso)}
+.btn--ghost{border:1.5px solid rgba(255,246,236,.6);color:var(--ivory);backdrop-filter:blur(6px);background:rgba(255,246,236,.06)}
+.btn--ghost:hover{background:rgba(255,246,236,.16)}
+.btn--sm{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:50%;background:var(--espresso);color:var(--ivory);place-items:center}
+@media (max-width:860px){
+  .nav ul{display:none;position:absolute;top:calc(100% + 8px);right:0;left:0;flex-direction:column;background:var(--ivory);border-radius:24px;padding:10px;box-shadow:var(--shadow)}
+  .nav.open ul{display:flex}
+  .nav ul a{padding:12px 16px;font-size:16px}
+  .menu-btn{display:grid}
+  .nav .btn--sm{display:none}
+}
+
+/* ============ HERO (premium mesh) ============ */
+.hero{display:flex;align-items:center;margin-top:calc(-1 * env(safe-area-inset-top, 0px));padding:calc(env(safe-area-inset-top, 0px) + 130px) 0 100px;overflow:hidden;background:var(--night);color:var(--ivory)}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);animation:drift 20s ease-in-out infinite alternate;will-change:transform}
+.blob-1{width:62vw;height:62vw;left:-18vw;top:-26vw;background:#9EC5EA;opacity:.75}
+.blob-2{width:52vw;height:52vw;right:-14vw;top:-14vw;background:#D46BC0;opacity:.95;animation-delay:-6s}
+.blob-3{width:58vw;height:48vw;left:14vw;bottom:-30vw;background:#E59BE3;opacity:.85;animation-delay:-11s}
+.blob-4{width:34vw;height:34vw;right:2vw;bottom:-12vw;background:#F4B6A0;opacity:.8;animation-delay:-3s}
+.blob-5{width:40vw;height:40vw;left:30vw;top:2vw;background:#4A1A3E;opacity:.9;animation-delay:-14s}
+@keyframes drift{to{transform:translate(5vw,4vw) scale(1.12)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(26,11,20,.55) 0%,rgba(26,11,20,.15) 55%,rgba(26,11,20,0) 100%),
+  radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(26,11,20,.55) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(255,246,236,.1);border:1px solid rgba(255,246,236,.28);backdrop-filter:blur(8px);font-size:13.5px;font-weight:500}
+.avail i{width:8px;height:8px;border-radius:50%;background:#9BF0B4;box-shadow:0 0 0 0 rgba(155,240,180,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(155,240,180,0)}100%{box-shadow:0 0 0 0 rgba(155,240,180,0)}}
+.hero .eyebrow{color:rgba(255,246,236,.75);font-size:12px}
+.hero .wordmark{font-size:clamp(46px,8.8vw,132px);background:linear-gradient(175deg,#FFFBF6 35%,#F8DCEF 75%,#E8C6F2);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(26,11,20,.35));padding-bottom:.08em}
+.tagline{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(22px,2.4vw,30px);color:#F8DCEF;font-variation-settings:"SOFT" 100,"WONK" 1;margin-top:-6px}
+.hero .lede{color:rgba(255,246,236,.82)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+.hero-meta{display:flex;align-items:center;gap:16px;margin-top:8px;flex-wrap:wrap}
+.hero-meta .mono{color:rgba(255,246,236,.7)}
+.hero-meta .socials a{background:rgba(255,246,236,.12);border:1px solid rgba(255,246,236,.25);width:38px;height:38px}
+.fan{position:relative;height:560px}
+.fc{position:absolute;width:220px;aspect-ratio:9/16;padding:7px;border-radius:24px;background:rgba(255,246,236,.92);box-shadow:0 30px 60px -20px rgba(26,11,20,.7),0 2px 4px rgba(26,11,20,.2)}
+.fc .ph{height:100%;border-radius:18px}
+.fc > img{display:block;width:100%;height:100%;object-fit:cover;border-radius:18px}
+.fc{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.fc:hover{z-index:5}
+
+.fc .chip{position:absolute;left:18px;bottom:18px;z-index:3;padding:6px 12px;border-radius:999px;background:rgba(255,246,236,.92);color:var(--espresso);font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+.fc .play{width:50px;height:50px;position:absolute;inset:0;margin:auto;z-index:2}
+.pill{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--ivory);font-family:var(--mono);font-size:11px;text-transform:uppercase;color:var(--espresso)}
+.fc1{left:2%;top:80px;transform:rotate(-9deg)}
+.fc2{left:50%;top:10px;margin-left:-110px;z-index:3;background:var(--pink)}
+.fc3{right:2%;top:100px;transform:rotate(8deg)}
+.fan .note{position:absolute;left:-4%;bottom:30px;z-index:6;background:var(--paper);padding:14px 18px;border-radius:6px;box-shadow:var(--shadow);transform:rotate(-5deg);font-family:var(--hand);font-size:20px;color:var(--espresso);line-height:1.2;max-width:210px}
+.fan .seal{position:absolute;right:-6px;bottom:20px;z-index:6;transform:rotate(10deg)}
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero-copy{align-items:center}
+  .hero .lede{margin-inline:auto}
+  .hero-ctas,.hero-meta{justify-content:center}
+  .hero-bg::after{background:radial-gradient(120% 90% at 50% 40%,rgba(26,11,20,.25) 0%,rgba(26,11,20,.6) 100%)}
+  .fan{height:430px;max-width:440px;width:100%;margin-inline:auto}
+  .fc{width:160px}
+  .fc2{margin-left:-80px}
+  .fan .note{font-size:16px;max-width:160px;left:0;bottom:0}
+  .fan .seal{width:90px;height:90px;right:0;bottom:0}
+}
+
+/* social band */
+.band{--sc:var(--cream);background:var(--cream);padding:22px 0}
+.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.band .eyebrow{color:var(--espresso)}
+.socials{display:flex;gap:10px}
+.socials a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--espresso);color:var(--ivory);transition:transform .2s, background .2s}
+.socials a:hover{transform:translateY(-3px) rotate(-6deg);background:var(--magenta)}
+.socials svg{width:20px;height:20px}
+
+/* ============ ABOUT ============ */
+.about{background:var(--cream);padding:90px 0 120px}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.collage{position:relative;padding:20px 10px 120px}
+.cloud-wrap{filter:drop-shadow(0 18px 26px rgba(59,24,19,.22)) drop-shadow(0 2px 2px rgba(59,24,19,.1));transform:rotate(-2deg)}
+.cloud{padding:52px 46px 70px;display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:center;background:var(--paper)}
+.idcard dl{display:grid;gap:12px}
+.idcard .row{display:grid;grid-template-columns:84px 1fr;align-items:end;border-bottom:1px solid rgba(74,36,20,.35);padding-bottom:3px}
+.idcard dt{font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--espresso)}
+.idcard dd{font-family:var(--hand);font-size:19px;line-height:1.1;color:var(--ink);transform:rotate(-2deg);transform-origin:left bottom}
+.idphoto{position:relative;background:#fff;padding:8px;box-shadow:0 6px 14px -6px rgba(0,0,0,.3);transform:rotate(3deg)}
+.idphoto .ph{aspect-ratio:4/5}
+.emboss{font-family:var(--serif);font-size:50px;letter-spacing:-.05em;color:var(--paper-2);text-shadow:-1px -1px 0 rgba(74,36,20,.16),1px 1px 0 rgba(255,255,255,.9);grid-column:1/-1;margin-top:-6px;line-height:1}
+.emboss .it{font-style:italic;font-weight:400}
+.emboss .up{font-weight:800}
+.collage .pinkframe{position:absolute;right:-6px;bottom:0;transform:rotate(4deg)}
+.pinkframe{background:var(--pink);padding:10px;display:flex;gap:8px;box-shadow:var(--shadow)}
+.pinkframe .ph{width:130px;aspect-ratio:3/4}
+.collage .seal{position:absolute;left:-14px;bottom:40px;transform:rotate(-10deg)}
+.about-copy .h2{margin:12px 0 22px;color:var(--espresso)}
+.about-copy p{margin-bottom:14px;color:#4E3328}
+.stats{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.stat{background:var(--paper);border-radius:22px;padding:16px 20px;box-shadow:var(--shadow);min-width:118px}
+.stat b{display:block;font-family:var(--serif);font-weight:800;font-size:34px;letter-spacing:-.03em;color:var(--espresso);line-height:1}
+.stat span{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase}
+.stat:nth-child(2){transform:rotate(-2deg);background:var(--lilac)}
+.stat:nth-child(3){transform:rotate(2deg);background:var(--rose)}
+@media (max-width:960px){.about-grid{grid-template-columns:1fr;gap:30px}}
+@media (max-width:560px){.cloud{grid-template-columns:1fr;padding:46px 34px 60px}.idphoto{width:min(200px,80%);margin-inline:auto}.emboss{font-size:34px;text-align:center}.collage .pinkframe .ph{width:96px}.collage .seal{width:96px;height:96px}}
+
+/* ============ WORK ============ */
+.work{background:var(--cream);padding:120px 0 80px}
+.work .h2{color:var(--espresso)}
+.filters{display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:54px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.chip{padding:10px 18px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1.5px rgba(74,36,20,.18);font-weight:500;font-size:14.5px;transition:all .2s;color:var(--espresso)}
+.chip:hover{box-shadow:inset 0 0 0 1.5px var(--magenta)}
+.chip[aria-pressed="true"]{background:var(--espresso);color:var(--ivory);box-shadow:none}
+.chip .n{font-family:var(--mono);font-size:11px;opacity:.6;margin-left:6px}
+.sound{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--pink);color:var(--espresso);font-family:var(--mono);font-size:12px;text-transform:uppercase}
+.sound svg{width:16px;height:16px}
+.sound[hidden]{display:none}
+.cat-block{margin-bottom:64px}
+.cat-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:26px;padding-bottom:12px;border-bottom:1.5px dashed rgba(74,36,20,.25)}
+.cat-head h3{font-family:var(--serif);font-weight:800;font-size:clamp(30px,4vw,46px);letter-spacing:-.035em;color:var(--espresso);line-height:1}
+.cat-head .dot{width:14px;height:14px;border-radius:50%;background:var(--fc);align-self:center;box-shadow:0 0 0 4px rgba(255,255,255,.6)}
+.cat-head .hand{color:var(--magenta);font-size:21px}
+.cat-head .mono{margin-left:auto;color:var(--muted)}
+.masonry{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px;align-items:start}
+@media (max-width:1000px){.masonry{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{position:relative;display:block;animation:pop .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.card .frame{border-radius:18px;padding:7px;background:var(--pink);box-shadow:var(--shadow);transition:transform .3s}
+.card:nth-child(3n+2) .frame{background:var(--paper)}
+.card:hover .frame{transform:translateY(-4px) rotate(-1deg)}
+.card .media{border-radius:12px;overflow:hidden;aspect-ratio:9/16;position:relative;background:#000}
+.crow{margin:0 0 34px}
+.crow-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.crow-head .n{font:600 13px/1 "JetBrains Mono",monospace;color:#fff;background:#3B1813;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;align-self:center}
+.crow-head b{font:italic 500 clamp(20px,2.4vw,26px)/1.1 Fraunces,serif;color:#3B1813}
+.crow-head small{font:15px "DM Sans",sans-serif;color:#8a5a4e}
+.crow-head .mono{margin-left:auto;font:12px "JetBrains Mono",monospace;color:#8a5a4e}
+.crow-slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.crow-slides figure{margin:0;position:relative;background:#E7A9D7;padding:6px;border-radius:18px;box-shadow:0 10px 24px -14px rgba(59,24,19,.45)}
+.crow-slides img,.crow-slides video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:13px}
+.crow-slides figcaption{position:absolute;top:14px;left:14px;font:600 11px/1 "JetBrains Mono",monospace;background:rgba(255,255,255,.88);color:#3B1813;padding:5px 7px;border-radius:999px}
+@media(max-width:560px){.crow-slides{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.card.is-carousel .media{aspect-ratio:4/5}
+.card .slides{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.card .slides::-webkit-scrollbar{display:none}
+.card .slides img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.card .dots{position:absolute;top:12px;left:0;right:0;display:flex;justify-content:center;gap:5px;z-index:2;pointer-events:none}
+.card .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5);transition:.2s}
+.card .dots i.on{background:#fff;width:16px;border-radius:3px}
+.card .media .ph,.card .media video{width:100%;height:100%;object-fit:cover}
+.hit{position:absolute;inset:0;z-index:3;display:grid;place-items:center}
+.play{width:58px;height:58px;border-radius:50%;background:rgba(255,246,236,.9);display:grid;place-items:center;transition:transform .2s}
+.card:hover .play{transform:scale(1.1)}
+.play svg{width:20px;height:20px;margin-left:3px;color:var(--espresso)}
+.card .over{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(30,13,11,.72));color:#fff;z-index:2;pointer-events:none}
+.card .over .tag{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.card .over b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:21px;line-height:1.1;margin-top:2px}
+.card .hook{font-family:var(--hand);font-size:17px;color:var(--espresso);padding:10px 6px 2px;line-height:1.25}
+.card .media > img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.metrics{display:flex;gap:6px;padding:8px 2px 1px;flex-wrap:wrap}
+.metrics span{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:rgba(255,246,236,.85);font-family:var(--mono);font-size:11px;color:var(--espresso);box-shadow:inset 0 0 0 1px rgba(74,36,20,.12)}
+.metrics b{font-weight:500}
+.metrics svg{width:13px;height:13px;flex:none}
+.card .star{width:36px;height:36px;top:-12px;right:-10px;transform:rotate(14deg)}
+.card .todo{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;z-index:2;color:rgba(255,255,255,.92);font-family:var(--mono);font-size:11px;line-height:1.5}
+.mute{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;background:rgba(255,246,236,.92);display:grid;place-items:center;z-index:4;color:var(--espresso);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.mute svg{width:18px;height:18px}
+dialog{border:0;padding:0;background:transparent;margin:auto;max-width:94vw}
+dialog::backdrop{background:rgba(26,11,20,.72);backdrop-filter:blur(6px)}
+.lb{background:var(--pink);padding:10px;border-radius:24px;position:relative;width:min(400px,94vw)}
+.lb .x{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;background:var(--ivory);color:var(--espresso);font-size:22px;box-shadow:var(--shadow);z-index:3}
+.lb-embed{border-radius:16px;overflow:auto;max-height:80vh;background:#fff;min-height:300px}
+.lb-embed iframe{display:block;width:100%;height:min(78vh,680px);border:0;background:#fff}
+.lb .cap{display:flex;justify-content:space-between;align-items:center;padding:10px 6px 2px;color:var(--espresso)}
+.lb .cap b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:20px}
+.lb .cap a{font-family:var(--mono);font-size:11px}
+@media (max-width:600px){.masonry{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}.card .frame{padding:5px;border-radius:14px}.card .over{padding:30px 10px 10px}.card .over b{font-size:16px}.card .over .tag{font-size:9px}.card .hook{font-size:14px}.metrics span{font-size:9.5px;padding:4px 7px;gap:3px}.metrics svg{width:11px;height:11px}.play{width:44px;height:44px}.cat-head .mono{margin-left:0;width:100%}}
+
+/* ============ NICHE ============ */
+.niche{background:var(--cream);padding:120px 0}
+.niche .h2{color:var(--espresso)}
+.niche-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:center}
+.niche-col{display:grid;gap:34px}
+.niche-col:first-child{justify-items:end}
+.oval{width:300px;aspect-ratio:3/4;border-radius:50%;padding:10px;background:var(--paper);box-shadow:var(--shadow);position:relative}
+.oval .ph{width:100%;height:100%;border-radius:50%}
+.oval .star{right:6px;top:30px}
+.folder{width:180px;text-align:center;transition:transform .25s}
+.folder:hover{transform:translateY(-6px) rotate(-3deg)}
+.folder .shape{position:relative;height:110px;border-radius:6px 14px 14px 14px;background:var(--fc);box-shadow:inset 0 -14px 0 rgba(0,0,0,.06),0 10px 20px -10px rgba(59,24,19,.4);margin-top:14px}
+.folder .shape::before{content:"";position:absolute;left:0;top:-13px;width:68px;height:18px;border-radius:8px 12px 0 0;background:var(--fc);filter:brightness(.93)}
+.folder .shape::after{content:"";position:absolute;inset:16px 10px auto;height:66px;border-radius:6px;background:var(--paper);transform:rotate(-3deg);opacity:.9}
+.folder b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;margin-top:10px;color:var(--espresso)}
+.folder small{font-family:var(--mono);font-size:11px;color:var(--muted)}
+@media (max-width:900px){.niche-grid{grid-template-columns:repeat(2,1fr);justify-items:center}.oval{grid-column:1/-1;order:-1;width:240px}.niche-col{display:contents}.folder{width:150px}}
+
+/* ============ ANALYTICS ============ */
+.analytics{padding:120px 0}
+.an-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.an-copy .h2{color:#fff;margin:10px 0 18px}
+.an-copy .lede{color:rgba(255,255,255,.92);margin-bottom:28px}
+.phone{width:250px;margin-inline:auto;aspect-ratio:9/19;border-radius:40px;background:var(--charcoal);padding:10px;box-shadow:0 40px 60px -20px rgba(20,10,40,.55);transform:rotate(-6deg);position:relative}
+.screen{background:var(--ivory);border-radius:31px;height:100%;overflow:hidden;padding:30px 12px 12px;display:flex;flex-direction:column;gap:10px}
+.screen .top{display:flex;align-items:center;gap:10px}
+.avatar{width:50px;height:50px;border-radius:50%;flex:none;background:radial-gradient(circle at 30% 30%,var(--rose),var(--magenta) 60%,var(--choc));box-shadow:0 0 0 2px var(--ivory),0 0 0 4px var(--magenta)}
+.screen .handle{font-weight:700;font-size:13px}
+.screen .nums{display:flex;gap:10px;font-size:10px;text-align:center;flex:1;justify-content:space-around}
+.screen .nums b{display:block;font-size:13px}
+.screen .bio{font-size:10px;line-height:1.4}
+.screen .bio b{font-size:11px}
+.screen .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:4px}
+.screen .tiles .ph{aspect-ratio:3/4}
+.tiles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tiles-grid.tiles-3{grid-template-columns:repeat(3,1fr)}
+.tiles-3 .tile b{font-size:clamp(34px,4vw,48px)}
+.screen .pname{display:flex;flex-direction:column;font-size:12px;line-height:1.25}
+.screen .pname span{font-size:10px;color:var(--muted)}
+.screen .follow{display:block;text-align:center;padding:7px;border-radius:9px;background:var(--magenta);color:#fff;font-size:11px;font-weight:600}
+@media (max-width:600px){.tiles-grid.tiles-3{grid-template-columns:1fr 1fr}.tiles-3 .tile:last-child{grid-column:1/-1}}
+.tile{background:rgba(255,246,236,.88);backdrop-filter:blur(6px);border-radius:22px;padding:18px;box-shadow:0 10px 30px -14px rgba(20,10,40,.5)}
+.tile b{display:block;font-family:var(--serif);font-weight:800;font-size:clamp(28px,3vw,38px);letter-spacing:-.03em;color:var(--espresso);line-height:1.05}
+.tile span{font-family:var(--mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
+.audience{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr 1fr;gap:28px;align-items:center}
+.donut{width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--magenta) 0 68%,var(--blue) 68% 96%,var(--lilac) 96% 100%);display:grid;place-items:center}
+.donut::before{content:"";width:64px;height:64px;border-radius:50%;background:var(--ivory)}
+.legend{display:grid;gap:8px;font-size:14px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.bars{display:grid;gap:10px}
+.bar{font-size:13px}
+.bar div{height:8px;border-radius:9px;background:rgba(74,36,20,.12);margin-top:4px;overflow:hidden}
+.bar div span{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--plum),var(--magenta))}
+@media (max-width:960px){.an-grid{grid-template-columns:1fr}.tiles-grid{grid-template-columns:repeat(2,1fr)}.audience{grid-template-columns:auto 1fr}.bars{grid-column:1/-1}}
+
+/* ============ BRANDS MARQUEE ============ */
+.brands{--sc:var(--choc);background:var(--choc);color:var(--ivory);padding:34px 0;overflow:hidden}
+.brands .eyebrow{text-align:center;color:rgba(255,246,236,.6);margin-bottom:16px;font-size:11px}
+.marquee{display:flex;width:max-content;animation:marq 90s linear infinite}
+.brands:hover .marquee{animation-play-state:paused}
+.mgroup{display:flex;gap:16px;padding-right:16px;align-items:center}
+.logo{flex:none;display:grid;place-items:center;height:84px;min-width:150px;padding:14px 24px;border-radius:18px;background:var(--cream);box-shadow:0 8px 18px -10px rgba(0,0,0,.5)}
+.logo.sq{padding-block:8px}.logo.sq img{max-height:68px}
+.logo.dark{background:#1A0B14;box-shadow:inset 0 0 0 1.5px rgba(255,246,236,.18)}
+.logo img{display:block;max-height:52px;max-width:230px;width:auto;height:auto;object-fit:contain}
+@media (prefers-reduced-motion:reduce){.marquee{animation-duration:240s}}
+@keyframes marq{to{transform:translateX(-50%)}}
+.b1{font-family:var(--serif);font-style:italic}
+.b2{font-family:var(--sans);font-weight:700;letter-spacing:.2em;font-size:22px!important}
+.b3{font-family:var(--serif);font-weight:800;letter-spacing:-.04em}
+.b4{font-family:var(--mono);font-size:22px!important}
+.b5{font-family:var(--sans);font-weight:400;letter-spacing:-.02em}
+
+/* ============ SERVICES ============ */
+.services{padding:120px 0}
+.services .h2{color:#fff}
+.services .sec-head .lede{color:rgba(255,246,236,.9)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.svc{border-radius:26px;padding:30px 26px 28px;box-shadow:var(--shadow)}
+.svc:nth-child(1){transform:rotate(-1.5deg)}
+.svc:nth-child(3){transform:rotate(1.5deg)}
+.svc .ph{aspect-ratio:4/3;border-radius:16px;margin-bottom:18px}
+.svc .clip{top:-26px;right:34px}
+.svc .pill{background:var(--pink)}
+.svc h3{font-family:var(--serif);font-weight:800;font-size:28px;letter-spacing:-.03em;margin:12px 4px 8px;color:var(--espresso);line-height:1.05}
+.svc h3 em{font-weight:400}
+.svc p{margin:0 4px 14px;color:#4E3328;font-size:15px}
+.svc ul{list-style:none;margin:0 4px;display:grid;gap:6px}
+.svc li{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.svc li svg{width:13px;height:13px;color:var(--magenta);flex:none}
+@media (max-width:900px){.svc-grid{grid-template-columns:1fr;max-width:440px;margin-inline:auto}}
+
+/* ============ PROCESS ============ */
+.process{--sc:var(--choc);background:var(--choc);color:var(--ivory);padding:110px 0}
+.process .h2{color:var(--ivory)}
+.process .sec-head .lede{color:rgba(255,246,236,.75)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border:1.5px dashed rgba(238,155,235,.4);border-radius:24px;padding:26px 22px}
+.step .num{font-family:var(--serif);font-style:italic;font-size:56px;line-height:1;color:var(--pink);font-variation-settings:"WONK" 1}
+.step h3{font-family:var(--serif);font-weight:700;font-size:23px;margin:10px 0 8px;color:var(--ivory)}
+.step p{font-size:15px;color:rgba(255,246,236,.78)}
+.step .mono{display:inline-block;margin-top:14px;color:var(--blue)}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* ============ RATES ============ */
+.rates{padding:130px 0 120px}
+.rates .h2{color:#fff}
+.rates .sec-head .lede{color:rgba(255,246,236,.9)}
+.rate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+.rate-grid.rate-one{grid-template-columns:minmax(0,440px);justify-content:center;margin-top:30px}
+.rate-one .rate{text-align:center;align-items:center}
+.rate .monthly{display:flex;align-items:center;gap:8px;margin:4px 0 20px;padding:10px 16px;border-radius:999px;background:var(--pink);color:var(--espresso);font-size:14px}
+.rate .monthly svg{width:14px;height:14px;color:var(--magenta);flex:none}
+.rate{border-radius:28px;padding:34px 28px 28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.rate.feat{outline:10px solid var(--pink);outline-offset:-1px;transform:translateY(-14px)}
+.rate .bulldog{top:-40px;left:50%;transform:translateX(-50%)}
+.rate .seal{position:absolute;right:-26px;top:-36px;width:96px;height:96px}
+.rate h3{font-family:var(--serif);font-weight:800;font-size:26px;letter-spacing:-.03em;color:var(--espresso);line-height:1.05}
+.rate h3 em{font-weight:400}
+.rate .desc{font-size:14.5px;color:#4E3328;margin:8px 0 18px}
+.price{display:flex;align-items:baseline;gap:8px;margin-bottom:18px;border-bottom:1px dashed rgba(74,36,20,.3);padding-bottom:18px}
+.price small{font-family:var(--mono);font-size:11px;text-transform:uppercase;color:var(--muted)}
+.price b{font-family:var(--serif);font-weight:800;font-size:48px;letter-spacing:-.04em;color:var(--espresso);line-height:1}
+.rate ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;flex:1}
+.rate li{display:flex;gap:10px;font-size:14.5px;align-items:flex-start}
+.rate li svg{width:16px;height:16px;flex:none;color:var(--magenta);margin-top:3px}
+.rate .btn{justify-content:center}
+.addons{margin-top:50px;border-radius:28px;padding:26px 30px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:rgba(255,246,236,.88);backdrop-filter:blur(6px);box-shadow:var(--shadow)}
+.addons h4{font-family:var(--serif);font-style:italic;font-weight:400;font-size:26px;color:var(--espresso)}
+.addons ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.addons li{background:var(--paper);border-radius:999px;padding:8px 14px;font-size:14px;box-shadow:inset 0 0 0 1.5px rgba(74,36,20,.15)}
+.addons li b{font-family:var(--mono);font-size:12px;color:var(--magenta);margin-left:6px}
+@media (max-width:900px){.rate-grid{grid-template-columns:1fr;max-width:440px;margin-inline:auto;gap:60px}.rate.feat{transform:none}.rate .seal{right:-8px}}
+
+/* ============ TESTIMONIALS ============ */
+.testi{background:var(--cream);padding:120px 0}
+.testi .h2{color:var(--espresso)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.t-card{border-radius:26px;padding:16px 16px 26px;box-shadow:var(--shadow)}
+.t-card:nth-child(1){transform:rotate(-2deg)}
+.t-card:nth-child(2){transform:translateY(20px)}
+.t-card:nth-child(3){transform:rotate(2deg)}
+.t-card{display:flex;flex-direction:column;gap:16px;padding:12px 12px 22px}
+.t-reel{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#3B1813}
+.t-reel video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.t-reel:hover video{transform:scale(1.04)}
+.t-reel::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(26,11,20,.55))}
+.t-watch{position:absolute;left:12px;top:12px;z-index:2;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(255,246,236,.92);color:var(--espresso);font-family:var(--mono);font-size:11px}
+.t-watch svg{width:12px;height:12px}
+.t-logo{display:grid;place-items:center;height:76px;margin:-52px 18px 0;position:relative;z-index:3;border-radius:16px;background:#fff;box-shadow:0 12px 24px -12px rgba(59,24,19,.45);padding:12px}
+.t-logo{overflow:hidden}.t-logo img{height:100%;width:auto;max-width:78%;min-height:0;object-fit:contain}
+.t-card q{margin:0 10px;flex:1}
+.t-link{align-self:flex-start;margin:0 10px;font-family:var(--mono);font-size:12px;color:var(--magenta);padding:7px 12px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1.5px rgba(74,36,20,.15)}
+.t-link:hover{background:var(--pink);color:var(--espresso)}
+.t-card .who{display:flex;align-items:center;gap:12px;margin:-26px 10px 14px;position:relative;z-index:2}
+.t-card .who .avatar{width:54px;height:54px;box-shadow:0 0 0 4px var(--paper)}
+.t-card .who div{margin-top:26px}
+.t-card .who b{display:block;font-size:15px}
+.t-card .who span{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.stars{display:flex;gap:2px;margin:0 10px 10px}
+.stars svg{width:18px;height:18px}
+.t-card q{display:block;margin:0 10px;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.35;color:var(--espresso);quotes:"“" "”"}
+@media (max-width:900px){.t-grid{grid-template-columns:1fr;max-width:440px;margin-inline:auto}.t-card:nth-child(2){transform:none}}
+
+/* ============ CONTACT ============ */
+.contact{padding:140px 0 40px;color:var(--ivory);text-align:center;overflow:hidden}
+.contact .sparkle{width:56px;height:56px;margin:0 auto 18px;animation:spin 30s linear infinite}
+.contact .h2{font-size:clamp(48px,9vw,120px);color:var(--ivory)}
+.contact .h2 em{color:#F8DCEF}
+.contact .lede{margin:20px auto 34px;color:rgba(255,246,236,.82)}
+.contact .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.contact .socials{justify-content:center;margin-top:34px}
+.contact .socials a{background:rgba(255,246,236,.12);border:1px solid rgba(255,246,236,.3)}
+.contact .seal{position:absolute;right:8%;top:90px;transform:rotate(12deg)}
+.contact .star{left:10%;top:120px;width:54px;height:54px}
+.footer{margin-top:110px;padding-top:24px;border-top:1px solid rgba(255,246,236,.18);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.footer .wordmark{font-size:30px;color:var(--ivory)}
+.footer nav{display:flex;gap:18px;flex-wrap:wrap}
+.footer nav a{font-size:14px;opacity:.8}
+.footer nav a:hover{opacity:1;color:var(--pink)}
+.footer .mono{opacity:.6}
+@media (max-width:700px){.contact .seal{right:-10px;top:40px;width:90px;height:90px}.contact .star{left:4%;top:60px}.footer{justify-content:center;text-align:center}}
+
+/* reveal */
+.reveal{opacity:1}
+@media (prefers-reduced-motion:no-preference){.reveal.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes rise{from{translate:0 18px}to{translate:0 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ SVG STICKER SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1B8"/><stop offset=".35" stop-color="#F2D27A"/><stop offset=".7" stop-color="#C9A23A"/><stop offset="1" stop-color="#E8C766"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F5F7"/><stop offset=".45" stop-color="#B9BBC2"/><stop offset=".6" stop-color="#E9EAEE"/><stop offset="1" stop-color="#8E9099"/>
+    </linearGradient>
+    <path id="sealPath" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+  </defs>
+  <symbol id="sparkle" viewBox="-50 -50 100 100">
+    <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round">
+      <path d="M0 -9 C7 -18,-7 -27,0 -44"/><path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(45)"/>
+      <path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(90)"/><path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(135)"/>
+      <path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(180)"/><path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(225)"/>
+      <path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(270)"/><path d="M0 -9 C7 -18,-7 -27,0 -44" transform="rotate(315)"/>
+    </g>
+    <circle r="9" fill="currentColor"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 100 100">
+    <path d="M50 10 L61 38 L92 39 L68 58 L77 89 L50 71 L23 89 L32 58 L8 39 L39 38Z" fill="url(#gold)" stroke="url(#gold)" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M44 26 L48 18" stroke="#FFF8DA" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <path d="M30 42 L22 42" stroke="#FFF8DA" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="clip" viewBox="0 0 40 100">
+    <path d="M13 30 V80 a8 8 0 0 0 16 0 V17 a12 12 0 0 0 -24 0 V72" fill="none" stroke="url(#silver)" stroke-width="3.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="bulldog" viewBox="0 0 100 70">
+    <path d="M24 34 C22 4, 78 4, 76 34" fill="none" stroke="url(#silver)" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="8" y="28" width="84" height="38" rx="6" fill="url(#silver)"/>
+    <rect x="8" y="50" width="84" height="3" fill="rgba(0,0,0,.14)"/>
+    <ellipse cx="50" cy="40" rx="14" ry="5" fill="rgba(0,0,0,.12)"/>
+  </symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></g></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-swipe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="6" width="12" height="15" rx="2" fill="currentColor"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></symbol>
+  <symbol id="i-muted" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path d="M22 9l-6 6M16 9l6 6"/></g></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></g></symbol>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="wordmark" aria-label="Khushi Thakur home"><span class="it">khushi</span><span class="up">thakur</span></a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">My Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#rates">Rates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn btn--dark btn--sm">Hire me for UGC ✦</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+  </button>
+</header>
+
+<main id="top">
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero grain">
+  <div class="hero-bg" aria-hidden="true"><span class="blob blob-1"></span><span class="blob blob-2"></span><span class="blob blob-3"></span><span class="blob blob-4"></span><span class="blob blob-5"></span></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="avail"><i></i>Booking UGC projects · Mumbai</span>
+      <p class="eyebrow">UGC Creator · Tech · Food · Lifestyle · Makeup &amp; Beauty</p>
+      <h1 class="wordmark"><span class="it">khushi</span><span class="up">thakur</span></h1>
+      <p class="tagline">it's all part of the experience ✦</p>
+      <p class="lede">Hi, I'm Khushi Thakur. I make honest, scroll-stopping UGC videos for your brand to post and run as ads: content that feels like a friend's recommendation and converts like an ad.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn btn--cream">See my work →</a>
+        <a href="#contact" class="btn btn--ghost">Hire me for UGC videos</a>
+      </div>
+      <div class="hero-meta">
+        <div class="socials">
+          <a href="https://www.instagram.com/enthumomo/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+          <a href="mailto:enthumomo@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+        </div>
+        <span class="mono">UGC creator · Mumbai</span>
+      </div>
+    </div>
+
+    <div class="fan" aria-hidden="true">
+      <a class="fc fc1" href="#work" tabindex="-1"><img src="work/DhPiUn7toXa.jpg" alt=""><span class="play"><svg><use href="#i-play"/></svg></span><span class="chip">tech</span></a>
+      <a class="fc fc2" href="#work" tabindex="-1">
+        <svg class="clip" style="top:-34px;right:30px"><use href="#clip"/></svg>
+        <img src="work/Dg5BhW8yBdy.jpg" alt=""><span class="play"><svg><use href="#i-play"/></svg></span><span class="chip">makeup &amp; beauty</span>
+        <svg class="star" style="left:-18px;top:60px;transform:rotate(-14deg)"><use href="#star"/></svg>
+      </a>
+      <a class="fc fc3" href="#work" tabindex="-1"><img src="work/DgwfU8YomLr.jpg" alt=""><span class="play"><svg><use href="#i-play"/></svg></span><span class="chip">food</span></a>
+      <svg class="seal" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="58" fill="#FFF6EC"/>
+        <g class="ring"><text font-family="DM Sans" font-weight="700" font-size="10.5" letter-spacing="2.2" fill="#4A2414"><textPath href="#sealPath">UGC CREATOR ✦ KHUSHI THAKUR ✦ </textPath></text></g>
+        <use href="#sparkle" x="40" y="40" width="40" height="40" style="color:#D46BC0"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- social band -->
+<div class="band scallop-top">
+  <div class="wrap">
+    <span class="eyebrow">UGC Portfolio · 2026</span>
+    <span class="mono" style="color:var(--muted)">based in Mumbai · working with brands everywhere ✦</span>
+    <div class="socials">
+      <a href="https://www.instagram.com/enthumomo/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="mailto:enthumomo@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 2. ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="collage reveal">
+      <div class="cloud-wrap">
+        <div class="cloud idcard" data-cloud>
+          <dl>
+            <div class="row"><dt>Name</dt><dd>Khushi Thakur</dd></div>
+            <div class="row"><dt>Personal IG</dt><dd>@enthumomo</dd></div>
+            <div class="row"><dt>Based in</dt><dd>Mumbai</dd></div>
+            <div class="row"><dt>Niche</dt><dd>Tech, food, beauty &amp; lifestyle</dd></div>
+            <div class="row"><dt>Vibe</dt><dd>Finds, yaps, side quests</dd></div>
+          </dl>
+          <div class="idphoto">
+            <div class="ph"><img class="photo" src="work/me/khushi-beach.jpg" alt="Khushi Thakur smiling on the beach" style="object-position:50% 30%"></div>
+            <svg class="clip" style="top:-34px;right:22px"><use href="#clip"/></svg>
+          </div>
+          <div class="emboss" aria-hidden="true"><span class="it">khushi</span><span class="up">thakur</span></div>
+        </div>
+      </div>
+      <div class="pinkframe">
+        <svg class="bulldog" style="top:-36px;left:50%;transform:translateX(-50%)"><use href="#bulldog"/></svg>
+        <div class="ph"><img class="photo" src="work/me/khushi-laugh.jpg" alt="Khushi laughing" style="object-position:62% 40%"></div>
+        <div class="ph"><img class="photo" src="work/me/khushi-gingham.jpg" alt="Khushi smiling in a gingham dress" style="object-position:48% 62%"></div>
+      </div>
+      <svg class="seal" viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="58" fill="#EE9BEB"/>
+        <g class="ring"><text font-family="DM Sans" font-weight="700" font-size="10.5" letter-spacing="2.2" fill="#4A2414"><textPath href="#sealPath">UGC CREATOR ✦ KHUSHI THAKUR ✦ </textPath></text></g>
+        <use href="#sparkle" x="40" y="40" width="40" height="40" style="color:#4A2414"/>
+      </svg>
+      <svg class="star" style="left:46%;bottom:96px;transform:rotate(-12deg)"><use href="#star"/></svg>
+    </div>
+
+    <div class="about-copy reveal">
+      <p class="eyebrow" style="color:var(--magenta)">✦ Nice to meet you</p>
+      <h2 class="h2">who <em>am I?</em></h2>
+      <p>Hi, I'm Khushi Thakur, a Mumbai-based UGC creator who turns everyday finds, food spots, gadgets and little side quests into content people actually stop for.</p>
+      <p>My style is honest, chatty and aesthetic. I talk to the camera like I'm talking to a friend, so your product feels discovered, not advertised. Because, honestly, it's all part of the experience.</p>
+      <div class="stats">
+        <div class="stat"><b>1.8M</b><span>organic views / mo</span></div>
+        <div class="stat"><b>4</b><span>content niches</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. MY WORK ============ -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle" style="color:var(--magenta)"><use href="#sparkle"/></svg>
+      <h2 class="h2">my <em>work</em></h2>
+      <p class="lede">Browse by category. Tap any card to watch it.</p>
+    </div>
+    <div class="filters">
+      <div class="chips" id="chips" role="group" aria-label="Category"></div>
+    </div>
+    <div id="grid"></div>
+  </div>
+  <dialog id="lb"><div class="lb"><button class="x" id="lbClose" aria-label="Close">×</button><div class="lb-embed" id="lbMedia"></div><div class="cap" id="lbCap"></div></div></dialog>
+</section>
+
+<!-- ============ 4. CATEGORIES ============ -->
+<section class="niche" id="niche">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle" style="color:var(--magenta)"><use href="#sparkle"/></svg>
+      <h2 class="h2">content <em>niche</em></h2>
+      <p class="lede">Tap a folder to see that category in my work.</p>
+    </div>
+    <div class="niche-grid reveal" id="nicheGrid"></div>
+  </div>
+</section>
+
+<!-- ============ ANALYTICS ============ -->
+<section class="analytics aura--cool grain" id="personal">
+  <div class="wrap an-grid">
+    <div class="reveal">
+      <div class="phone">
+        <div class="screen">
+          <div class="handle">enthumomo</div>
+          <div class="top">
+            <div class="avatar"></div>
+            <div class="pname"><b>Khushi Thakur ✦</b><span>personal page</span></div>
+          </div>
+          <div class="bio">Finds | Yap | Side quests<br>✨ it's all part of the experience ✨<br>📍 Mumbai</div>
+          <a class="follow" href="https://www.instagram.com/enthumomo/" target="_blank" rel="noopener">Visit @enthumomo</a>
+          <div class="tiles">
+            <div class="ph" style="--a:#F29CB7;--c:#D9A48F"></div><div class="ph" style="--a:#9EC5EA;--c:#E59BE3"></div><div class="ph" style="--a:#F4B6A0;--c:#C98A7A"></div>
+            <div class="ph" style="--a:#DDAAFF;--c:#B9786A"></div><div class="ph" style="--a:#EE9BEB;--c:#F2C9B5"></div><div class="ph" style="--a:#9EC5EA;--c:#D46BC0"></div>
+            <div class="ph" style="--a:#F4B6A0;--c:#E59BE3"></div><div class="ph" style="--a:#F29CB7;--c:#C88E7C"></div><div class="ph" style="--a:#DDAAFF;--c:#9EC5EA"></div>
+          </div>
+        </div>
+        <svg class="star" style="right:-18px;top:40px;transform:rotate(16deg)"><use href="#star"/></svg>
+      </div>
+    </div>
+    <div class="an-copy reveal">
+      <p class="eyebrow" style="color:#fff">✦ The personal plug</p>
+      <h2 class="h2">my personal <em>page</em></h2>
+      <p class="lede">Outside of UGC, I run <b>@enthumomo</b>, where I experiment and test hooks, formats and trends in real time, and every single view is organic. I also run another page that's just my personality, so I'm always on top of what's trending. You don't have to do the trend research: you can rely on me for it.</p>
+      <div class="tiles-grid tiles-3">
+        <div class="tile"><b>1.8M</b><span>views / month, right now</span></div>
+        <div class="tile"><b>2×+</b><span>my previous best of 800K a month</span></div>
+        <div class="tile"><b>100%</b><span>organic · zero paid promotion</span></div>
+      </div>
+      <a href="https://www.instagram.com/enthumomo/" target="_blank" rel="noopener" class="btn btn--cream" style="margin-top:26px">Visit @enthumomo ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<section class="brands scallop-top scallop-bottom" aria-label="Brands">
+  <p class="eyebrow">Brands I've created for</p>
+  <div class="marquee" id="marquee">
+    <div class="mgroup">
+      <span class="logo"><img src="work/brands/coca-cola.png" alt="Coca-Cola" decoding="async"></span>
+      <span class="logo"><img src="work/brands/blinkit.png" alt="Blinkit" decoding="async"></span>
+      <span class="logo"><img src="work/brands/plum.png" alt="Plum" decoding="async"></span>
+      <span class="logo"><img src="work/brands/pilgrim.png" alt="Pilgrim" decoding="async"></span>
+      <span class="logo"><img src="work/brands/sleepy-owl.png" alt="Sleepy Owl Coffee" decoding="async"></span>
+      <span class="logo"><img src="work/brands/wishcare.png" alt="WishCare" decoding="async"></span>
+      <span class="logo"><img src="work/brands/chhedas.png" alt="Chheda's" decoding="async"></span>
+      <span class="logo"><img src="work/brands/happy-monk.png" alt="Happy Monk" decoding="async"></span>
+      <span class="logo"><img src="work/brands/superyou.png" alt="SuperYou" decoding="async"></span>
+      <span class="logo"><img src="work/brands/carmesi.png" alt="Carmesi" decoding="async"></span>
+      <span class="logo"><img src="work/brands/nua.png" alt="Nua" decoding="async"></span>
+      <span class="logo"><img src="work/brands/masterchow.png" alt="MasterChow" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/pac-cosmetics.png" alt="PAC Cosmetics" decoding="async"></span>
+      <span class="logo"><img src="work/brands/chicnutrix.png" alt="ChicNutrix" decoding="async"></span>
+      <span class="logo"><img src="work/brands/supr.png" alt="SUPR Wellness" decoding="async"></span>
+      <span class="logo"><img src="work/brands/azah.png" alt="Azah" decoding="async"></span>
+      <span class="logo"><img src="work/brands/better-bright.png" alt="Better Bright" decoding="async"></span>
+      <span class="logo"><img src="work/brands/goat-life.png" alt="Goat Life" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/4700bc.png" alt="4700BC" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/cheffin.png" alt="Cheffin" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/bazana.png" alt="Bazana" decoding="async"></span>
+      <span class="logo"><img src="work/brands/plush.png" alt="Plush" decoding="async"></span>
+      <span class="logo"><img src="work/brands/so-sorry-sugar.png" alt="So Sorry Sugar" decoding="async"></span>
+      <span class="logo"><img src="work/brands/millwize.png" alt="Millwize" decoding="async"></span>
+      <span class="logo"><img src="work/brands/ownly.png" alt="Ownly" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/jify.png" alt="Jify" decoding="async"></span>
+      <span class="logo"><img src="work/brands/waterscience.png" alt="Waterscience" decoding="async"></span>
+      <span class="logo"><img src="work/brands/tripsky.png" alt="Tripsky" decoding="async"></span>
+      <span class="logo"><img src="work/brands/faff.png" alt="Faff" decoding="async"></span>
+      <span class="logo"><img src="work/brands/not-just-vanilla.png" alt="Not Just Vanilla" decoding="async"></span>
+      <span class="logo sq"><img src="work/brands/local-ferment-co.png" alt="Local Ferment Co." decoding="async"></span>
+      <span class="logo dark sq"><img src="work/brands/sort-my-scene.png" alt="Sort My Scene" decoding="async"></span>
+      <span class="logo"><img src="work/brands/the-sunday-club.png" alt="The Sunday Club" decoding="async"></span>
+      <span class="logo"><img src="work/brands/hack-daily.png" alt="Hack Daily" decoding="async"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services aura grain" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle" style="color:var(--ivory)"><use href="#sparkle"/></svg>
+      <h2 class="h2">services <em>I provide</em></h2>
+      <p class="lede">Everything you need for organic posts, paid ads and your product pages.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc paper reveal">
+        <svg class="clip"><use href="#clip"/></svg>
+        <span class="pill">01 · product review</span>
+        <h3>honest <em>reviews</em></h3>
+        <p>Real, chatty videos that walk through your product's features, feel and results.</p>
+        <ul><li><svg><use href="#sparkle"/></svg>Unboxing + first impressions</li><li><svg><use href="#sparkle"/></svg>Taste tests &amp; try-outs</li><li><svg><use href="#sparkle"/></svg>Voiceover or talking head</li></ul>
+      </article>
+      <article class="svc paper reveal">
+        <svg class="clip"><use href="#clip"/></svg>
+        <span class="pill">02 · paid ugc video</span>
+        <h3>ads that <em>convert</em></h3>
+        <p>Short-form videos built for Reels &amp; Meta ads: strong hooks, a clear CTA and variations to test.</p>
+        <ul><li><svg><use href="#sparkle"/></svg>3 hook variations</li><li><svg><use href="#sparkle"/></svg>Problem → solution scripts</li><li><svg><use href="#sparkle"/></svg>Ad-ready captions</li></ul>
+      </article>
+      <article class="svc paper reveal">
+        <svg class="clip"><use href="#clip"/></svg>
+        <span class="pill">03 · ugc photography</span>
+        <h3>aesthetic <em>photos</em></h3>
+        <p>Lifestyle and product shots in real settings for your socials, website and emails.</p>
+        <ul><li><svg><use href="#sparkle"/></svg>In-hand + flat lays</li><li><svg><use href="#sparkle"/></svg>Café &amp; at-home setups</li><li><svg><use href="#sparkle"/></svg>Edited, high-res</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process scallop-top scallop-bottom">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle"><use href="#sparkle"/></svg>
+      <h2 class="h2">how I <em>work</em></h2>
+      <p class="lede">Simple and stress-free: brief, script, film &amp; edit, deliver.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">01</div><h3>The brief</h3><p>You share your product, goals and must-say points. I ask the right questions.</p></div>
+      <div class="step reveal"><div class="num">02</div><h3>Script &amp; hooks</h3><p>I write concepts and 3+ hooks for your approval before filming.</p></div>
+      <div class="step reveal"><div class="num">03</div><h3>Film &amp; edit</h3><p>Shot in natural light, or at night with a proper lighting setup. Edited with captions, music and pacing for the platform.</p></div>
+      <div class="step reveal"><div class="num">04</div><h3>Deliver</h3><p>Final files, rounds of revisions and raw footage.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RATES (placeholder prices) ============ -->
+<section class="rates aura grain" id="rates">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle" style="color:var(--ivory)"><use href="#sparkle"/></svg>
+      <h2 class="h2">my rate <em>card</em></h2>
+      <p class="lede">Every brief is different, so packages are custom. Bundles are always open.</p>
+    </div>
+    <div class="rate-grid rate-one">
+      <article class="rate paper feat reveal">
+        <svg class="bulldog"><use href="#bulldog"/></svg>
+        <h3>ugc <em>videos</em></h3>
+        <p class="desc">Scroll-stopping short-form videos for your brand to post and run as ads.</p>
+        <div class="price"><small>starting from</small><b>₹4,500</b></div>
+        <p class="monthly"><svg><use href="#sparkle"/></svg><span>Monthly packages come with a <b>good discount</b></span></p>
+        <a href="#contact" class="btn btn--pink">Hire me for UGC videos</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testi">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <svg class="sparkle" style="color:var(--magenta)"><use href="#sparkle"/></svg>
+      <h2 class="h2">kind <em>words</em></h2>
+    </div>
+    <div class="t-grid">
+      <article class="t-card paper reveal">
+        <a class="t-reel" href="https://www.instagram.com/reel/De67UXToTvQ/" target="_blank" rel="noopener" aria-label="Watch the Waterscience reel on Instagram">
+          <video src="work/De67UXToTvQ.mp4" poster="work/De67UXToTvQ.jpg" muted loop playsinline preload="none"></video>
+          <span class="t-watch"><svg><use href="#i-play"/></svg>watch the reel ↗</span>
+        </a>
+        <a class="t-logo" href="https://www.waterscience.in/" target="_blank" rel="noopener"><img src="work/logos/waterscience.png" alt="Waterscience"></a>
+        <q>The kind of visual flow you had in the first video is something my manager loved, perfect. Let's go live with one.</q>
+        <a class="t-link" href="https://www.waterscience.in/" target="_blank" rel="noopener">waterscience.in ↗</a>
+      </article>
+      <article class="t-card paper reveal">
+        <a class="t-reel" href="https://www.instagram.com/reel/DdWi89QSr0h/" target="_blank" rel="noopener" aria-label="Watch the Jify reel on Instagram">
+          <video src="work/DdWi89QSr0h.mp4" poster="work/DdWi89QSr0h.jpg" muted loop playsinline preload="none"></video>
+          <span class="t-watch"><svg><use href="#i-play"/></svg>watch the reel ↗</span>
+        </a>
+        <a class="t-logo" href="https://jifyfood.com/" target="_blank" rel="noopener"><img src="work/logos/jify.png" alt="Jify"></a>
+        <q>Hi, the video works well!! Post this collaboration, let's do 4–6 UGC videos every month. We would also like to sponsor a whole ramen kit for you.</q>
+        <a class="t-link" href="https://jifyfood.com/" target="_blank" rel="noopener">jifyfood.com ↗</a>
+      </article>
+      <article class="t-card paper reveal">
+        <a class="t-reel" href="https://www.instagram.com/reel/DgP6S6WIaSH/" target="_blank" rel="noopener" aria-label="Watch the Tripsky reel on Instagram">
+          <video src="work/DgP6S6WIaSH.mp4" poster="work/DgP6S6WIaSH.jpg" muted loop playsinline preload="none"></video>
+          <span class="t-watch"><svg><use href="#i-play"/></svg>watch the reel ↗</span>
+        </a>
+        <a class="t-logo" href="https://trips.ky/" target="_blank" rel="noopener"><img src="work/logos/tripsky.png" alt="Tripsky"></a>
+        <q>Hey, due to the current reel collaboration we have received 3000+ signups on our launch day! Thank you :)</q>
+        <a class="t-link" href="https://trips.ky/" target="_blank" rel="noopener">trips.ky ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact aura--dark grain" id="contact">
+  <svg class="star"><use href="#star"/></svg>
+  <svg class="seal" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="58" fill="#EE9BEB"/>
+    <g class="ring"><text font-family="DM Sans" font-weight="700" font-size="10.5" letter-spacing="2.2" fill="#4A2414"><textPath href="#sealPath">UGC FOR YOUR BRAND ✦ HIRE ME ✦ </textPath></text></g>
+    <use href="#sparkle" x="40" y="40" width="40" height="40" style="color:#4A2414"/>
+  </svg>
+  <div class="wrap">
+    <div class="reveal">
+      <svg class="sparkle"><use href="#sparkle"/></svg>
+      <h2 class="h2">let's make it <em>glow</em></h2>
+      <p class="lede">Tell me about your brand and the UGC you need: videos made for you to post on your own page and run as ads.</p>
+      <div class="ctas">
+        <a href="mailto:enthumomo@gmail.com" class="btn btn--cream">enthumomo@gmail.com</a>
+        <button class="btn btn--ghost" id="copyBtn">Copy email</button>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/enthumomo/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="mailto:enthumomo@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <footer class="footer">
+      <span class="wordmark"><span class="it">khushi</span><span class="up">thakur</span></span>
+      <nav><a href="#about">About</a><a href="#work">My Work</a><a href="#services">Services</a><a href="#rates">Rates</a><a href="#contact">Contact</a></nav>
+      <span class="mono">© 2026 · Khushi Thakur · UGC creator</span>
+    </footer>
+  </div>
+</section>
+</main>
+
+<script>
+/* =====================================================
+   ✦ ADD YOUR WORK HERE ✦
+   Each video goes under its category. Two ways to add one:
+
+   1) UPLOADED VIDEO (e.g. a passion project not on Instagram yet)
+      Put the file in the "work" folder next to this page, then:
+        { video: "work/tech-earbuds.mp4", title: "Earbuds unboxing", views: "12.4K", shares: "310" }
+      → plays right in the card, muted by default, with a sound button.
+
+   2) INSTAGRAM LINK
+        { video: "work/ABC123xyz.mp4", cover: "work/ABC123xyz.jpg", cover: "work/tech-cover.jpg",
+          title: "App walkthrough", views: "48K", shares: "1.2K" }
+      → shows your cover image; tapping it plays the reel from Instagram.
+        (cover is optional: without it the card shows the category gradient)
+
+   views / shares are optional too: leave them out to hide that tag.
+   ===================================================== */
+const WORK = {
+  tech: [
+    { video: "work/DhPiUn7toXa.mp4", cover: "work/DhPiUn7toXa.jpg", title: "Weekend plans, sorted", brand: "Sort My Scene" },
+    { video: "work/DgP6S6WIaSH.mp4", cover: "work/DgP6S6WIaSH.jpg", title: "The trip planner I wish I'd had" },
+    { video: "work/DgEt-GXhSnC.mp4", cover: "work/DgEt-GXhSnC.jpg", title: "Never chasing refunds again", brand: "Faff" },
+    { video: "work/Dd9H4qUyMzR.mp4", cover: "work/Dd9H4qUyMzR.jpg", title: "Sign up for paid collabs" },
+  ],
+  food: [
+    { video: "work/DgwfU8YomLr.mp4", cover: "work/DgwfU8YomLr.jpg", title: "My current food obsession", brand: "MasterChow" },
+    { video: "work/Df7QAlsoVDe.mp4", cover: "work/Df7QAlsoVDe.jpg", title: "Protein I actually look forward to", brand: "SUPR" },
+    { video: "work/DdrHIMOyKOp.mp4", cover: "work/DdrHIMOyKOp.jpg", title: "Tastes like Maggi, better macros" },
+    { video: "work/DdohyYHSSeH.mp4", cover: "work/DdohyYHSSeH.jpg", title: "Cheapest all-veg protein in India", brand: "Blinkit" },
+  ],
+  beauty: [
+    { video: "work/Dg5BhW8yBdy.mp4", cover: "work/Dg5BhW8yBdy.jpg", title: "One palette, 17 looks", brand: "PAC Cosmetics" },
+    { video: "work/DeMkrNNSdOz.mp4", cover: "work/DeMkrNNSdOz.jpg", title: "Everyday gloss under ₹200" },
+    { video: "work/Ddx3FiKIhmu.mp4", cover: "work/Ddx3FiKIhmu.jpg", title: "Sunday reset, fresh feel", brand: "Not Just Vanilla" },
+    { video: "work/De67UXToTvQ.mp4", cover: "work/De67UXToTvQ.jpg", title: "Hard water was the hair-fall culprit" },
+  ],
+  lifestyle: [
+    { video: "work/DgKGJfhodNf.mp4", cover: "work/DgKGJfhodNf.jpg", title: "From to-do list to doing" },
+    { video: "work/DgCmax9oXfY.mp4", cover: "work/DgCmax9oXfY.jpg", title: "For the multi-passionate girlies" },
+    { video: "work/Df1Lwd3oYWO.mp4", cover: "work/Df1Lwd3oYWO.jpg", title: "The party footage, finally", brand: "Local Ferment Co." },
+    { video: "work/DgHfmraIWFC.mp4", cover: "work/DgHfmraIWFC.jpg", title: "Have you watched it yet?" },
+  ],
+  carousels: [
+    { images: ["work/DY5PPvViPW6-0.jpg","work/DY5PPvViPW6-1.jpg","work/DY5PPvViPW6-2.jpg","work/DY5PPvViPW6-3.jpg","work/DY5PPvViPW6-4.jpg"], title: "Aa gaye, Papa Pancho Da Dhaba" },
+    { images: ["work/shoot-1.jpg","work/shoot-2.jpg","work/shoot-3.mp4","work/shoot-4.mp4","work/shoot-5.jpg","work/shoot-6.mp4","work/shoot-7.jpg","work/shoot-8.jpg","work/shoot-9.jpg"], title: "How to be a baddie without being bad", brand: "Rifle shooting, Goregaon West" },
+  ],
+};
+
+const CATEGORIES = {
+  tech:      {label:"Tech",       color:"#B9C8FF", ph:["#9EC5EA","#2A1A4A","#7B8FD6"], blurb:"gadgets, apps & unboxings"},
+  food:      {label:"Food",       color:"#F7B57A", ph:["#F4B6A0","#4A2414","#E8A07A"], blurb:"cafés, recipes & taste tests"},
+  beauty:    {label:"Makeup & Beauty", color:"#DDAAFF", ph:["#DDAAFF","#522A6F","#C08FE0"], blurb:"makeup, skincare & GRWMs"},
+  lifestyle: {label:"Lifestyle",  color:"#F29CB7", ph:["#F29CB7","#3B1813","#D9A48F"], blurb:"me experimenting with formats & editing styles"},
+  carousels: {label:"Carousels",  color:"#F6C7A8", ph:["#F6C7A8","#4A2414","#E9A98C"], blurb:"every slide, in order", kind:"carousel"},
+};
+</script>
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const keys = Object.keys(CATEGORIES);
+
+  /* nav menu */
+  const nav = $("#nav"), mb = $("#menuBtn");
+  mb.addEventListener("click", () => { const o = nav.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
+  nav.querySelectorAll("ul a").forEach(a => a.addEventListener("click", () => { nav.classList.remove("open"); mb.setAttribute("aria-expanded", false); }));
+
+  /* marquee loop */
+  const mq = $("#marquee"), mg = mq.querySelector(".mgroup").cloneNode(true); mg.setAttribute("aria-hidden", "true"); mg.querySelectorAll("img").forEach(i => i.alt = ""); mq.appendChild(mg);
+
+  /* ---------- WORK ---------- */
+  const cleanIg = u => { try { const x = new URL(u); return `https://www.instagram.com${x.pathname.replace(/\/?$/,"/")}`; } catch { return null; } };
+  const items = {};
+  keys.forEach(cat => {
+    items[cat] = (WORK[cat] || []).map((entry, i) => {
+      const e = typeof entry === "string" ? {ig: entry} : entry;
+      return {cat, ig: e.ig ? cleanIg(e.ig) : null, video: e.video || "", cover: e.cover || "", images: e.images || [], title: e.title || `${CATEGORIES[cat].label} ${i+1}`, hook: e.hook || "", brand: e.brand || "",
+              views: e.views != null ? String(e.views) : "", shares: e.shares != null ? String(e.shares) : ""};
+    }).filter(it => it.ig || it.video || it.images.length);
+  });
+  const all = keys.flatMap(k => items[k]);
+  const hasVideo = all.some(i => i.video);
+  let soundOn = false;
+
+  function cardHTML(it, i){
+    const p = CATEGORIES[it.cat].ph;
+    const star = i % 4 === 1 ? '<svg class="star"><use href="#star"/></svg>' : "";
+    const over = `<div class="over"><span class="tag">${CATEGORIES[it.cat].kind === "carousel" ? "Carousel" : "UGC video"} · ${esc(it.brand || CATEGORIES[it.cat].label)}</span><b>${esc(it.title)}</b></div>`;
+    const body = it.images.length
+      ? `<div class="slides" tabindex="0" aria-label="${esc(it.title)}, swipe for more">${it.images.map((s, k) => `<img src="${esc(s)}" alt="${esc(it.title)}, photo ${k+1}" loading="lazy">`).join("")}</div>
+         <div class="dots">${it.images.map((_, k) => `<i${k ? "" : ' class="on"'}></i>`).join("")}</div>`
+      : it.video
+      ? `<video src="${esc(it.video)}" ${it.cover ? `poster="${esc(it.cover)}"` : ""} ${soundOn ? "" : "muted"} loop playsinline preload="none"></video>
+         <button class="mute" aria-label="${soundOn ? "Mute" : "Unmute"} video" aria-pressed="${soundOn}"><svg><use href="${soundOn ? "#i-sound" : "#i-muted"}"/></svg></button>`
+      : `${it.cover ? `<img class="cover" src="${esc(it.cover)}" alt="" loading="lazy">` : `<div class="ph" style="--a:${p[0]};--b:${p[1]};--c:${p[2]}"></div>`}
+         <a class="hit" href="${esc(it.ig)}" target="_blank" rel="noopener" data-ig="${esc(it.ig)}" data-title="${esc(it.title)}" aria-label="Play ${esc(it.title)} on Instagram"><span class="play"><svg><use href="${CATEGORIES[it.cat].kind === "carousel" ? "#i-swipe" : "#i-play"}"/></svg></span></a>`;
+    return `<article class="card${CATEGORIES[it.cat].kind === "carousel" ? " is-carousel" : ""}" style="animation-delay:${i*40}ms">${star}<div class="frame"><div class="media">${body}${over}</div>${metricsHTML(it.views, it.shares)}${it.hook ? `<p class="hook">${esc(it.hook)}</p>` : ""}</div></article>`;
+  }
+  function carouselHTML(it, i){
+    return `<div class="crow"><div class="crow-head"><span class="n">${i+1}</span><b>${esc(it.title)}</b>${it.brand ? `<small>${esc(it.brand)}</small>` : ""}<span class="mono">${it.images.length} slides</span></div>
+      <div class="crow-slides">${it.images.map((s, k) => `<figure>${/\.mp4$/i.test(s) ? `<video src="${esc(s)}" poster="${esc(s.replace(/\.mp4$/i, ".jpg"))}" muted loop playsinline preload="none" aria-label="${esc(it.title)}, slide ${k+1} (video)"></video>` : `<img src="${esc(s)}" alt="${esc(it.title)}, slide ${k+1}" loading="lazy">`}<figcaption>${k+1}</figcaption></figure>`).join("")}</div>${metricsHTML(it.views, it.shares)}</div>`;
+  }
+  function metricsHTML(views, shares){
+    if (!views && !shares) return "";
+    return `<div class="metrics">${views ? `<span><svg><use href="#i-eye"/></svg><b>${esc(views)}</b> views</span>` : ""}${shares ? `<span><svg><use href="#i-share"/></svg><b>${esc(shares)}</b> shares</span>` : ""}</div>`;
+  }
+  function todoHTML(cat, i){
+    const p = CATEGORIES[cat].ph;
+    return `<article class="card" style="animation-delay:${i*40}ms"><div class="frame"><div class="media">
+      <div class="ph" style="--a:${p[0]};--b:${p[1]};--c:${p[2]}"></div>
+      <div class="todo">add a video file or<br>Instagram link in<br>WORK.${cat}</div></div>${metricsHTML("—", "—")}</div></article>`;
+  }
+  function render(c){
+    const cats = c === "all" ? keys : [c];
+    $("#grid").innerHTML = cats.map(cat => {
+      const C = CATEGORIES[cat], list = items[cat];
+      return `<div class="cat-block" data-cat="${cat}">
+        <div class="cat-head" style="--fc:${C.color}"><span class="dot"></span><h3>${C.label}</h3><span class="hand">${C.blurb}</span><span class="mono">${list.length} ${list.length === 1 ? "piece" : "pieces"}</span></div>
+        ${C.kind === "carousel" ? list.map(carouselHTML).join("") : `<div class="masonry">${list.length ? list.map(cardHTML).join("") : [0,1,2,3].map(i => todoHTML(cat, i)).join("")}</div>`}
+      </div>`;
+    }).join("");
+    document.querySelectorAll(".card video, .crow video").forEach(v => vio.observe(v));
+    document.querySelectorAll(".card .slides").forEach(s => s.addEventListener("scroll", () => {
+      const k = Math.round(s.scrollLeft / s.clientWidth);
+      s.parentElement.querySelectorAll(".dots i").forEach((d, j) => d.classList.toggle("on", j === k));
+    }, {passive: true}));
+  }
+  // only play self-hosted videos while they're on screen
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.3});
+
+  /* filters */
+  $("#chips").innerHTML = [["all","All"], ...keys.map(k => [k, CATEGORIES[k].label])]
+    .map(([k,l]) => `<button class="chip" data-c="${k}" aria-pressed="${k==="all"}">${l}<span class="n">${k === "all" ? all.length : items[k].length}</span></button>`).join("");
+  $("#chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) setCat(b.dataset.c); });
+  function setCat(c){ document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.c === c)); render(c); }
+  render("all");
+  document.querySelectorAll(".t-reel video").forEach(v => { vio.observe(v); v.addEventListener("timeupdate", () => { if (v.currentTime > 8) v.currentTime = 0; }); });
+
+  /* sound: every video starts muted; each card has its own sound toggle */
+  const setIcon = (btn, on) => { btn.querySelector("use").setAttribute("href", on ? "#i-sound" : "#i-muted"); btn.setAttribute("aria-pressed", on); };
+
+  /* Instagram player popup (on a normal website); inside sandboxed hosts that block embeds, cards link out instead */
+  const canEmbed = /^https?:$/.test(location.protocol) && !/claude/i.test(location.hostname);
+  const lb = $("#lb");
+  $("#grid").addEventListener("click", e => {
+    const m = e.target.closest(".mute");
+    if (m) { const v = m.parentElement.querySelector("video"); v.muted = !v.muted; v.play().catch(()=>{}); setIcon(m, !v.muted); m.setAttribute("aria-label", v.muted ? "Unmute video" : "Mute video"); return; }
+    const h = e.target.closest(".hit"); if (!h || !canEmbed) return; // no embed allowed → the link opens the reel on Instagram
+    e.preventDefault();
+    const url = h.dataset.ig;
+    $("#lbMedia").innerHTML = `<iframe src="${esc(url)}embed/" title="${esc(h.dataset.title)} on Instagram" loading="lazy" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture"></iframe>`;
+    $("#lbCap").innerHTML = `<b>${esc(h.dataset.title)}</b><a href="${esc(url)}" target="_blank" rel="noopener">open on IG ↗</a>`;
+    lb.showModal();
+  });
+  const closeLb = () => { lb.close(); $("#lbMedia").innerHTML = ""; };
+  $("#lbClose").addEventListener("click", closeLb);
+  lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+  lb.addEventListener("close", () => { $("#lbMedia").innerHTML = ""; });
+
+
+  /* niche folders */
+  const folder = k => `<button class="folder" data-go="${k}" style="--fc:${CATEGORIES[k].color}"><div class="shape"></div><b>${CATEGORIES[k].label}</b><small>${CATEGORIES[k].blurb}</small></button>`;
+  const nk = keys.filter(k => !CATEGORIES[k].kind), half = Math.ceil(nk.length/2);
+  $("#nicheGrid").innerHTML =
+    `<div class="niche-col">${nk.slice(0,half).map(folder).join("")}</div>
+     <div class="oval"><div class="ph"><img class="photo" src="work/me/khushi-smile.jpg" alt="Khushi Thakur smiling" style="object-position:50% 28%"></div><svg class="star"><use href="#star"/></svg></div>
+     <div class="niche-col">${nk.slice(half).map(folder).join("")}</div>`;
+  document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => { setCat(b.dataset.go); $("#work").scrollIntoView({behavior:"smooth"}); }));
+
+  /* copy email */
+  $("#copyBtn").addEventListener("click", async e => {
+    try { await navigator.clipboard.writeText("enthumomo@gmail.com"); e.target.textContent = "Copied ✦"; }
+    catch { e.target.textContent = "enthumomo@gmail.com"; }
+    setTimeout(() => e.target.textContent = "Copy email", 2000);
+  });
+
+  /* cloud-shaped card */
+  function cloud(el){
+    const w = el.offsetWidth, h = el.offsetHeight; if (!w) return;
+    const b = Math.max(16, Math.min(30, w/16));
+    const n = Math.max(3, Math.round((w-2*b)/(b*2.6))), dx = (w-2*b)/n;
+    const m = Math.max(2, Math.round((h-2*b)/(b*2.6))), dy = (h-2*b)/m;
+    let d = `M${b} ${b}`;
+    for (let i=0;i<n;i++) d += ` a${dx/2} ${b} 0 0 1 ${dx} 0`;
+    for (let i=0;i<m;i++) d += ` a${b} ${dy/2} 0 0 1 0 ${dy}`;
+    for (let i=0;i<n;i++) d += ` a${dx/2} ${b} 0 0 1 ${-dx} 0`;
+    for (let i=0;i<m;i++) d += ` a${b} ${dy/2} 0 0 1 0 ${-dy}`;
+    el.style.clipPath = `path('${d} Z')`;
+  }
+  const ro = new ResizeObserver(es => es.forEach(e => cloud(e.target)));
+  document.querySelectorAll("[data-cloud]").forEach(el => ro.observe(el));
+
+  /* reveal on scroll */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
